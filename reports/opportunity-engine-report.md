@@ -1,6 +1,6 @@
 # Opportunity Engine Report
 
-Generated: 2026-11-29
+Generated: 2026-12-06
 
 | Priority | Opportunity | Tool | Industry | Confidence | Source |
 |---:|---|---|---|---:|---|
